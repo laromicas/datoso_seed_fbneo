@@ -3,9 +3,12 @@ from datoso.repositories.dat_file import XMLDatFile
 
 systems = {
     'FinalBurn Neo - Arcade Games': 'arcade',
+    'FinalBurn Neo - Astrocade Home Computer Games': 'astrocade',
+    'FinalBurn Neo - Atari 2600 Games': 'atari2600',
     'FinalBurn Neo - ColecoVision Games': 'coleco',
     'FinalBurn Neo - Fairchild Channel F Games': 'channelf',
     'FinalBurn Neo - FDS Games': 'fds',
+    'FinalBurn Neo - GBA Games': 'gba',
     'FinalBurn Neo - Game Gear Games': 'gamegear',
     'FinalBurn Neo - Master System Games': 'sms',
     'FinalBurn Neo - Megadrive Games': 'megadrive',
@@ -15,6 +18,7 @@ systems = {
     'FinalBurn Neo - NES Games': 'nes',
     'FinalBurn Neo - SNES Games': 'snes',
     'FinalBurn Neo - PC-Engine Games': 'pce',
+    'FinalBurn Neo - Sega 32X Games': '32x',
     'FinalBurn Neo - Sega SG-1000 Games': 'sg1000',
     'FinalBurn Neo - SuprGrafx Games': 'sgx',
     'FinalBurn Neo - TurboGrafx 16 Games': 'tg16',

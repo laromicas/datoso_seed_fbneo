@@ -1,46 +1,44 @@
-![Datoso](https://github.com/laromicas/datoso/blob/master/bearlogo.png)
+![Datoso](https://github.com/laromicas/datoso/blob/master/bearlogo.png?raw=true)
 
 # Datoso Seed FinalBurn Neo
 
-Datoso is a WIP Python command line tool to download and organize your Dat Roms.
-As today the tool supports dat-omatic, redump, and translated-english dats.
-It merges all the dats in a tree folder structure thought to use with Emulators rather than dats.
-The dat file format must be compatible with [ROMVault](https://www.romvault.com/).
+[Datoso](https://github.com/laromicas/datoso) is a Python command line tool that downloads DAT files and organizes
+them into a [ROMVault](https://www.romvault.com/)-compatible DatRoot.
+This seed adds the DATs of [FinalBurn Neo](https://github.com/finalburnneo/FBNeo), the arcade and console emulator.
 
-FinalBurn Neo is an emulator for Arcade Games & Select Consoles.
+## What it fetches
+
+FinalBurn Neo DATs for arcade and every supported console. They come from one of two sources (`FBNEO.DownloadFrom`):
+
+- `libretro`: the DATs published in [libretro/FBNeo](https://github.com/libretro/FBNeo) (`dats/` of `master`).
+- `finalburnneo` (default): downloads the latest FinalBurn Neo release and runs it with `-listinfo…` to generate the
+  newest DATs. With a Windows build (`win32`/`win64`, picked from your Python) this needs Windows or WSL interop.
 
 ## Installation
 
-Datoso requires python 3.11+.
+Requires Python 3.11+. Use pip (a virtual environment is recommended):
 
-For latests dats it is needed to extract them from fbneo windows executable files.
-
-Use pip (recommended to use a virtual environment):
-If you only need this plugin you can install it directly
-
-``` bash
-pip install datoso_seed_fbneo
-
+```bash
+pip install datoso-seed-fbneo
+pip install "datoso[fbneo]"   # same, through datoso's extras
 ```
-
-
-For latest dats (only tested on windows or wsl) you can use the following command:
-``` bash
-datoso config --set FBNEO.DownloadFrom finalburnneo # this needs someway to execute windows executables, doesn't work with linux executables
-
-datoso config --set FBNEO.System win64 # or win32
-```
-
-
 
 ## Usage
 
-Check [Datoso](https://github.com/laromicas/datoso) for usage.
+```bash
+datoso fbneo --fetch --process   # or -f -p
+datoso fbneo -h                  # every option
+```
 
+| Option | Config `[FBNEO]` | Default |
+|---|---|---|
+| `--source finalburnneo\|libretro` | `DownloadFrom` | `finalburnneo` |
+| `--system win32\|win64\|linuxsdl1.2\|linuxsdl2` | `System` | `win64` or `win32` |
 
-## TODO
+Options apply to that run. To make one permanent, set it in the config, e.g.
+`datoso config --set FBNEO.DownloadFrom libretro`.
 
--   Tests
+See [Datoso](https://github.com/laromicas/datoso) for configuration and the other commands.
 
 ## Contributing
 
