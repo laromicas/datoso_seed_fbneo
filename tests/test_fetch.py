@@ -127,8 +127,10 @@ def test_kill_windows_process_needs_wsl(monkeypatch, tmp_path):
 def test_extract_stops_a_leftover_emulator_first(folders, monkeypatch):
     with zipfile.ZipFile(folders.download / 'fbneo.zip', 'w') as zip_ref:
         zip_ref.writestr('fbneo64.exe', 'new build')
+    if not fetch.config.has_section('FBNEO'):  # no user config on CI
+        fetch.config.add_section('FBNEO')
+    monkeypatch.setitem(fetch.config['FBNEO'], 'System', 'win64')  # init() picks the executable from it
     fetcher = fetch.FetchFinalBurnNeo(url='', folders=folders)
-    fetcher.exec = 'fbneo64.exe'
     order = []
     monkeypatch.setattr(fetch, 'kill_windows_process', lambda path: order.append(('kill', path.name)))
     monkeypatch.setattr(fetcher, 'get_dats', lambda: order.append(('dats', None)))
