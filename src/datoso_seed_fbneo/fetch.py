@@ -1,6 +1,9 @@
 """Fetch and download DAT files."""
 import os
+import shutil
+import subprocess
 import zipfile
+from contextlib import suppress
 from datetime import datetime
 from pathlib import Path
 
@@ -8,8 +11,10 @@ from dateutil import tz
 
 from datoso.configuration import config, logger
 from datoso.configuration.folder_helper import Folders
+from datoso.errors import SeedFetchError
 from datoso.helpers.download import DownloadProgress, downloader
 from datoso_seed_fbneo import __prefix__
+from datoso_seed_fbneo.args import DEFAULTS, default_system
 
 urls = {
     'libretro': 'https://github.com/libretro/FBNeo/archive/refs/heads/master.zip',
@@ -29,9 +34,13 @@ urls = {
 
 listinfos = {
     '-listinfo': 'FinalBurn Neo Arcade Games.dat',
+    '-listinfo32xonly': 'FinalBurn Neo Sega 32X Games.dat',
+    '-listinfoastrocadeonly': 'FinalBurn Neo Astrocade Home Computer Games.dat',
+    '-listinfoatari2600only': 'FinalBurn Neo Atari 2600 Games.dat',
     '-listinfochannelfonly': 'FinalBurn Neo Fairchild Channel F Games.dat',
     '-listinfocolecoonly': 'FinalBurn Neo ColecoVision Games.dat',
     '-listinfofdsonly': 'FinalBurn Neo FDS Games.dat',
+    '-listinfogbaonly': 'FinalBurn Neo GBA Games.dat',
     '-listinfoggonly': 'FinalBurn Neo Game Gear Games.dat',
     '-listinfomdonly': 'FinalBurn Neo Megadrive Games.dat',
     '-listinfomsxonly': 'FinalBurn Neo MSX 1 Games.dat',
@@ -70,27 +79,18 @@ class FetchLibretro(FBNeoFetcher):
         logger.info(f'Extracting dats from {self.folders.download}\n')
 
     def extract_dats(self) -> None:
-        """Extract DAT files."""
-        full = config['FBNEO'].getboolean('FetchFull', True)
-        light = config['FBNEO'].getboolean('FetchLight', False)
-
+        """Extract the DAT files of the repo's dats/ folder."""
         with zipfile.ZipFile(self.folders.download / 'fbneo.zip', 'r') as zip_ref:
-            filelist = [f for f in zip_ref.filelist if f.filename.startswith('FBNeo-master/dats/')
-                        and f.filename.endswith('.dat')]
-            filelist_full = [f for f in filelist if '/light/' not in f.filename]
-            filelist_light = [f for f in filelist if '/light/' in f.filename]
-            if full:
-                for file in filelist_full:
-                    file_name = file.filename
-                    file.filename = Path(file_name).name
-                    zip_ref.extract(file, self.folders.dats / 'full')
-                    file.filename = file_name
-            if light:
-                for file in filelist_light:
-                    file_name = file.filename
-                    file.filename = Path(file_name).name
-                    zip_ref.extract(file, self.folders.dats / 'light')
-                    file.filename = file_name
+            dats = [f for f in zip_ref.filelist if f.filename.startswith('FBNeo-master/dats/')
+                    and f.filename.endswith('.dat')]
+            if not dats:
+                msg = 'no DATs found in FBNeo-master/dats/ of the libretro download'
+                raise SeedFetchError(msg)
+            for file in dats:
+                file_name = file.filename
+                file.filename = Path(file_name).name
+                zip_ref.extract(file, self.folders.dats)
+                file.filename = file_name
 
 
 class FetchFinalBurnNeo(FBNeoFetcher):
@@ -121,16 +121,29 @@ class FetchFinalBurnNeo(FBNeoFetcher):
                 self.exec = 'fbneo'
 
     def execute_fbneo(self, parameter: str, file: str) -> None:
-        """Execute FBNeo command."""
-        full = config['FBNEO'].getboolean('FetchFull', True)
-        light = config['FBNEO'].getboolean('FetchLight', False)
-
-        if full:
-            command = f'{self.exec_folder / self.exec} {parameter} > "{self.folders.dats / "full" / file}"'
-        if light:
-            command = f'{self.exec_folder / self.exec} {parameter} > "{self.folders.dats / "light" / file}"'
-
-        os.system(f'cd {self.exec_folder} && {command}')  # noqa: S605
+        """Run the emulator with a -listinfo switch and write its DAT; raise SeedFetchError if it can't."""
+        executable = self.exec_folder / self.exec
+        output = self.folders.dats / file
+        with open(output, 'wb') as dat:
+            try:
+                process = subprocess.Popen(  # noqa: S603
+                    [str(executable), parameter], cwd=self.exec_folder, stdout=dat, stderr=subprocess.PIPE,
+                    start_new_session=True)  # Ctrl-C reaches datoso, which then stops the emulator
+            except OSError as exc:
+                msg = f"can't run {executable.name} (a Windows build needs Windows or WSL interop): {exc}"
+                raise SeedFetchError(msg) from exc
+            try:
+                _, stderr = process.communicate()
+            except BaseException:
+                stop_emulator(process, executable)
+                output.unlink(missing_ok=True)
+                raise
+        if process.returncode != 0:
+            msg = f'{executable.name} {parameter} failed ({process.returncode}): {stderr.decode(errors="ignore")}'
+            raise SeedFetchError(msg.strip())
+        if output.stat().st_size == 0:
+            msg = f'{executable.name} {parameter} wrote an empty DAT'
+            raise SeedFetchError(msg)
 
     def get_dats(self) -> None:
         """Get DAT files."""
@@ -140,9 +153,32 @@ class FetchFinalBurnNeo(FBNeoFetcher):
     def extract_dats(self) -> None:
         """Extract DAT files."""
         self.init()
+        kill_windows_process(self.exec_folder / self.exec)  # a leftover run would block replacing the executable
         with zipfile.ZipFile(self.folders.download / 'fbneo.zip', 'r') as zip_ref:
             zip_ref.extractall(self.exec_folder)
         self.get_dats()
+
+def stop_emulator(process: subprocess.Popen, executable: Path) -> None:
+    """Kill an interrupted emulator run, and its Windows process when it is a .exe run through WSL interop."""
+    with suppress(OSError):
+        process.kill()
+    with suppress(subprocess.TimeoutExpired):
+        process.wait(timeout=10)
+    kill_windows_process(executable)
+
+
+def kill_windows_process(executable: Path) -> None:
+    """Under WSL, stop the Windows process running exactly this .exe (other copies of the emulator are left alone)."""
+    if executable.suffix.lower() != '.exe' or not (shutil.which('powershell.exe') and shutil.which('wslpath')):
+        return
+    with suppress(OSError, subprocess.SubprocessError):
+        windows_path = subprocess.run(  # noqa: S603
+            ['wslpath', '-w', str(executable)], capture_output=True, text=True, check=True, timeout=10,  # noqa: S607
+        ).stdout.strip().replace("'", "''")
+        command = f"Get-Process | Where-Object {{ $_.Path -eq '{windows_path}' }} | Stop-Process -Force"
+        subprocess.run(['powershell.exe', '-NoProfile', '-Command', command],  # noqa: S603, S607
+                       capture_output=True, check=False, timeout=30)
+
 
 def backup(folders: Folders) -> None:
     """Backup DAT files."""
@@ -166,25 +202,16 @@ def fbneo_fetcher_factory(source: str, folders: Folders) -> FBNeoFetcher:
     """Create a fetcher based on the source."""
     if source == 'libretro':
         return FetchLibretro(url=urls['libretro'], folders=folders)
-    system: str = config.get('FBNEO', 'System', fallback='win64')
+    system: str = config.get('FBNEO', 'System') or default_system()
     return FetchFinalBurnNeo(url=urls['finalburnneo'][system], folders=folders)
 
 def fetch() -> None:
     """Fetch and download DAT files."""
-    fetch_full = config.getboolean('FBNEO', 'FetchFull', fallback=True)
-    fetch_light = config.getboolean('FBNEO', 'FetchLight', fallback=False)
-    extras = []
-    if fetch_full:
-        extras.append('full')
-    if fetch_light:
-        extras.append('light')
-
-    folder_helper = Folders(seed=__prefix__, extras=extras)
+    folder_helper = Folders(seed=__prefix__)
     folder_helper.clean_dats()
     folder_helper.create_all()
 
-    download_from = config.get('FBNEO','DownloadFrom', fallback='libretro') # libretro or finalburnneo
-    print()
+    download_from = config.get('FBNEO', 'DownloadFrom') or DEFAULTS['DownloadFrom']
     fetcher = fbneo_fetcher_factory(download_from, folder_helper)
 
     fetcher.download()
