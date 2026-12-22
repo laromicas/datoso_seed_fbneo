@@ -1,0 +1,559 @@
+{
+ "source": "",
+ "generated": {
+  "datoso": "2.0.0b2",
+  "date": "2026-12-22",
+  "systems_sha1": "151268ec01150452105a4dc24cec9d9b02317983",
+  "settings": {
+   "GENERAL": {
+    "UnionCharacter": "-",
+    "Overwrite": "false"
+   },
+   "PREFIXES": {
+    "Arcade": "Arcade",
+    "Audio": "Other/Audio",
+    "Book": "Other/Book",
+    "Calculator": "Other/Calculator",
+    "Computer": "Computer",
+    "Console": "Consoles",
+    "Handheld": "Consoles",
+    "PDA": "Mobile",
+    "Phone": "Mobile",
+    "Source Code": "Other/Source Code",
+    "Video": "Other/Video",
+    "Mobile": "Mobile",
+    "Manuals": "Other/Manuals",
+    "BIOS Images": "Other/BIOS Images",
+    "Web": "Web",
+    "Flash": "Web"
+   }
+  }
+ },
+ "dats": [
+  {
+   "file": "FinalBurn Neo Arcade Games.dat",
+   "kind": "file",
+   "class": "FbneoDat",
+   "header": {
+    "name": "FinalBurn Neo - Arcade Games",
+    "description": "FinalBurn Neo v1.0.0.03 Arcade Games",
+    "category": "Standard DatFile",
+    "version": "1.0.0.03",
+    "author": "FinalBurn Neo",
+    "homepage": "https://neo-source.com/",
+    "url": "https://neo-source.com/",
+    "clrmamepro": {
+     "@forcenodump": "ignore"
+    }
+   },
+   "name": "FinalBurn Neo - Arcade Games",
+   "seed": "fbneo",
+   "date": "",
+   "version": null,
+   "expected": {
+    "path": "Emulators/FinalBurnNeo/roms/arcade",
+    "target": "Emulators/FinalBurnNeo/roms/arcade/FinalBurn Neo Arcade Games.dat"
+   }
+  },
+  {
+   "file": "FinalBurn Neo Astrocade Home Computer Games.dat",
+   "kind": "file",
+   "class": "FbneoDat",
+   "header": {
+    "name": "FinalBurn Neo - Astrocade Home Computer Games",
+    "description": "FinalBurn Neo v1.0.0.03 Astrocade Home Computer Games",
+    "category": "Standard DatFile",
+    "version": "1.0.0.03",
+    "author": "FinalBurn Neo",
+    "homepage": "https://neo-source.com/",
+    "url": "https://neo-source.com/",
+    "clrmamepro": {
+     "@forcenodump": "ignore"
+    }
+   },
+   "name": "FinalBurn Neo - Astrocade Home Computer Games",
+   "seed": "fbneo",
+   "date": "",
+   "version": null,
+   "expected": {
+    "path": "Emulators/FinalBurnNeo/roms/astrocade",
+    "target": "Emulators/FinalBurnNeo/roms/astrocade/FinalBurn Neo Astrocade Home Computer Games.dat"
+   }
+  },
+  {
+   "file": "FinalBurn Neo Atari 2600 Games.dat",
+   "kind": "file",
+   "class": "FbneoDat",
+   "header": {
+    "name": "FinalBurn Neo - Atari 2600 Games",
+    "description": "FinalBurn Neo v1.0.0.03 Atari 2600 Games",
+    "category": "Standard DatFile",
+    "version": "1.0.0.03",
+    "author": "FinalBurn Neo",
+    "homepage": "https://neo-source.com/",
+    "url": "https://neo-source.com/",
+    "clrmamepro": {
+     "@forcenodump": "ignore"
+    }
+   },
+   "name": "FinalBurn Neo - Atari 2600 Games",
+   "seed": "fbneo",
+   "date": "",
+   "version": null,
+   "expected": {
+    "path": "Emulators/FinalBurnNeo/roms/atari2600",
+    "target": "Emulators/FinalBurnNeo/roms/atari2600/FinalBurn Neo Atari 2600 Games.dat"
+   }
+  },
+  {
+   "file": "FinalBurn Neo ColecoVision Games.dat",
+   "kind": "file",
+   "class": "FbneoDat",
+   "header": {
+    "name": "FinalBurn Neo - ColecoVision Games",
+    "description": "FinalBurn Neo v1.0.0.03 ColecoVision Games",
+    "category": "Standard DatFile",
+    "version": "1.0.0.03",
+    "author": "FinalBurn Neo",
+    "homepage": "https://neo-source.com/",
+    "url": "https://neo-source.com/",
+    "clrmamepro": {
+     "@forcenodump": "ignore"
+    }
+   },
+   "name": "FinalBurn Neo - ColecoVision Games",
+   "seed": "fbneo",
+   "date": "",
+   "version": null,
+   "expected": {
+    "path": "Emulators/FinalBurnNeo/roms/coleco",
+    "target": "Emulators/FinalBurnNeo/roms/coleco/FinalBurn Neo ColecoVision Games.dat"
+   }
+  },
+  {
+   "file": "FinalBurn Neo FDS Games.dat",
+   "kind": "file",
+   "class": "FbneoDat",
+   "header": {
+    "name": "FinalBurn Neo - FDS Games",
+    "description": "FinalBurn Neo v1.0.0.03 FDS Games",
+    "category": "Standard DatFile",
+    "version": "1.0.0.03",
+    "author": "FinalBurn Neo",
+    "homepage": "https://neo-source.com/",
+    "url": "https://neo-source.com/",
+    "clrmamepro": {
+     "@forcenodump": "ignore"
+    }
+   },
+   "name": "FinalBurn Neo - FDS Games",
+   "seed": "fbneo",
+   "date": "",
+   "version": null,
+   "expected": {
+    "path": "Emulators/FinalBurnNeo/roms/fds",
+    "target": "Emulators/FinalBurnNeo/roms/fds/FinalBurn Neo FDS Games.dat"
+   }
+  },
+  {
+   "file": "FinalBurn Neo Fairchild Channel F Games.dat",
+   "kind": "file",
+   "class": "FbneoDat",
+   "header": {
+    "name": "FinalBurn Neo - Fairchild Channel F Games",
+    "description": "FinalBurn Neo v1.0.0.03 Fairchild Channel F Games",
+    "category": "Standard DatFile",
+    "version": "1.0.0.03",
+    "author": "FinalBurn Neo",
+    "homepage": "https://neo-source.com/",
+    "url": "https://neo-source.com/",
+    "clrmamepro": {
+     "@forcenodump": "ignore"
+    }
+   },
+   "name": "FinalBurn Neo - Fairchild Channel F Games",
+   "seed": "fbneo",
+   "date": "",
+   "version": null,
+   "expected": {
+    "path": "Emulators/FinalBurnNeo/roms/channelf",
+    "target": "Emulators/FinalBurnNeo/roms/channelf/FinalBurn Neo Fairchild Channel F Games.dat"
+   }
+  },
+  {
+   "file": "FinalBurn Neo GBA Games.dat",
+   "kind": "file",
+   "class": "FbneoDat",
+   "header": {
+    "name": "FinalBurn Neo - GBA Games",
+    "description": "FinalBurn Neo v1.0.0.03 GBA Games",
+    "category": "Standard DatFile",
+    "version": "1.0.0.03",
+    "author": "FinalBurn Neo",
+    "homepage": "https://neo-source.com/",
+    "url": "https://neo-source.com/",
+    "clrmamepro": {
+     "@forcenodump": "ignore"
+    }
+   },
+   "name": "FinalBurn Neo - GBA Games",
+   "seed": "fbneo",
+   "date": "",
+   "version": null,
+   "expected": {
+    "path": "Emulators/FinalBurnNeo/roms/gba",
+    "target": "Emulators/FinalBurnNeo/roms/gba/FinalBurn Neo GBA Games.dat"
+   }
+  },
+  {
+   "file": "FinalBurn Neo Game Gear Games.dat",
+   "kind": "file",
+   "class": "FbneoDat",
+   "header": {
+    "name": "FinalBurn Neo - Game Gear Games",
+    "description": "FinalBurn Neo v1.0.0.03 Game Gear Games",
+    "category": "Standard DatFile",
+    "version": "1.0.0.03",
+    "author": "FinalBurn Neo",
+    "homepage": "https://neo-source.com/",
+    "url": "https://neo-source.com/",
+    "clrmamepro": {
+     "@forcenodump": "ignore"
+    }
+   },
+   "name": "FinalBurn Neo - Game Gear Games",
+   "seed": "fbneo",
+   "date": "",
+   "version": null,
+   "expected": {
+    "path": "Emulators/FinalBurnNeo/roms/gamegear",
+    "target": "Emulators/FinalBurnNeo/roms/gamegear/FinalBurn Neo Game Gear Games.dat"
+   }
+  },
+  {
+   "file": "FinalBurn Neo MSX 1 Games.dat",
+   "kind": "file",
+   "class": "FbneoDat",
+   "header": {
+    "name": "FinalBurn Neo - MSX 1 Games",
+    "description": "FinalBurn Neo v1.0.0.03 MSX 1 Games",
+    "category": "Standard DatFile",
+    "version": "1.0.0.03",
+    "author": "FinalBurn Neo",
+    "homepage": "https://neo-source.com/",
+    "url": "https://neo-source.com/",
+    "clrmamepro": {
+     "@forcenodump": "ignore"
+    }
+   },
+   "name": "FinalBurn Neo - MSX 1 Games",
+   "seed": "fbneo",
+   "date": "",
+   "version": null,
+   "expected": {
+    "path": "Emulators/FinalBurnNeo/roms/msx",
+    "target": "Emulators/FinalBurnNeo/roms/msx/FinalBurn Neo MSX 1 Games.dat"
+   }
+  },
+  {
+   "file": "FinalBurn Neo Master System Games.dat",
+   "kind": "file",
+   "class": "FbneoDat",
+   "header": {
+    "name": "FinalBurn Neo - Master System Games",
+    "description": "FinalBurn Neo v1.0.0.03 Master System Games",
+    "category": "Standard DatFile",
+    "version": "1.0.0.03",
+    "author": "FinalBurn Neo",
+    "homepage": "https://neo-source.com/",
+    "url": "https://neo-source.com/",
+    "clrmamepro": {
+     "@forcenodump": "ignore"
+    }
+   },
+   "name": "FinalBurn Neo - Master System Games",
+   "seed": "fbneo",
+   "date": "",
+   "version": null,
+   "expected": {
+    "path": "Emulators/FinalBurnNeo/roms/sms",
+    "target": "Emulators/FinalBurnNeo/roms/sms/FinalBurn Neo Master System Games.dat"
+   }
+  },
+  {
+   "file": "FinalBurn Neo Megadrive Games.dat",
+   "kind": "file",
+   "class": "FbneoDat",
+   "header": {
+    "name": "FinalBurn Neo - Megadrive Games",
+    "description": "FinalBurn Neo v1.0.0.03 Megadrive Games",
+    "category": "Standard DatFile",
+    "version": "1.0.0.03",
+    "author": "FinalBurn Neo",
+    "homepage": "https://neo-source.com/",
+    "url": "https://neo-source.com/",
+    "clrmamepro": {
+     "@forcenodump": "ignore"
+    }
+   },
+   "name": "FinalBurn Neo - Megadrive Games",
+   "seed": "fbneo",
+   "date": "",
+   "version": null,
+   "expected": {
+    "path": "Emulators/FinalBurnNeo/roms/megadrive",
+    "target": "Emulators/FinalBurnNeo/roms/megadrive/FinalBurn Neo Megadrive Games.dat"
+   }
+  },
+  {
+   "file": "FinalBurn Neo NES Games.dat",
+   "kind": "file",
+   "class": "FbneoDat",
+   "header": {
+    "name": "FinalBurn Neo - NES Games",
+    "description": "FinalBurn Neo v1.0.0.03 NES Games",
+    "category": "Standard DatFile",
+    "version": "1.0.0.03",
+    "author": "FinalBurn Neo",
+    "homepage": "https://neo-source.com/",
+    "url": "https://neo-source.com/",
+    "clrmamepro": {
+     "@forcenodump": "ignore"
+    }
+   },
+   "name": "FinalBurn Neo - NES Games",
+   "seed": "fbneo",
+   "date": "",
+   "version": null,
+   "expected": {
+    "path": "Emulators/FinalBurnNeo/roms/nes",
+    "target": "Emulators/FinalBurnNeo/roms/nes/FinalBurn Neo NES Games.dat"
+   }
+  },
+  {
+   "file": "FinalBurn Neo Neo Geo Games.dat",
+   "kind": "file",
+   "class": "FbneoDat",
+   "header": {
+    "name": "FinalBurn Neo - Neo Geo Games",
+    "description": "FinalBurn Neo v1.0.0.03 Neo Geo Games",
+    "category": "Standard DatFile",
+    "version": "1.0.0.03",
+    "author": "FinalBurn Neo",
+    "homepage": "https://neo-source.com/",
+    "url": "https://neo-source.com/",
+    "clrmamepro": {
+     "@forcenodump": "ignore"
+    }
+   },
+   "name": "FinalBurn Neo - Neo Geo Games",
+   "seed": "fbneo",
+   "date": "",
+   "version": null,
+   "expected": {
+    "path": "Emulators/FinalBurnNeo/roms/neogeo",
+    "target": "Emulators/FinalBurnNeo/roms/neogeo/FinalBurn Neo Neo Geo Games.dat"
+   }
+  },
+  {
+   "file": "FinalBurn Neo Neo Geo Pocket Games.dat",
+   "kind": "file",
+   "class": "FbneoDat",
+   "header": {
+    "name": "FinalBurn Neo - Neo Geo Pocket Games",
+    "description": "FinalBurn Neo v1.0.0.03 Neo Geo Pocket Games",
+    "category": "Standard DatFile",
+    "version": "1.0.0.03",
+    "author": "FinalBurn Neo",
+    "homepage": "https://neo-source.com/",
+    "url": "https://neo-source.com/",
+    "clrmamepro": {
+     "@forcenodump": "ignore"
+    }
+   },
+   "name": "FinalBurn Neo - Neo Geo Pocket Games",
+   "seed": "fbneo",
+   "date": "",
+   "version": null,
+   "expected": {
+    "path": "Emulators/FinalBurnNeo/roms/ngp",
+    "target": "Emulators/FinalBurnNeo/roms/ngp/FinalBurn Neo Neo Geo Pocket Games.dat"
+   }
+  },
+  {
+   "file": "FinalBurn Neo PC-Engine Games.dat",
+   "kind": "file",
+   "class": "FbneoDat",
+   "header": {
+    "name": "FinalBurn Neo - PC-Engine Games",
+    "description": "FinalBurn Neo v1.0.0.03 PC-Engine Games",
+    "category": "Standard DatFile",
+    "version": "1.0.0.03",
+    "author": "FinalBurn Neo",
+    "homepage": "https://neo-source.com/",
+    "url": "https://neo-source.com/",
+    "clrmamepro": {
+     "@forcenodump": "ignore"
+    }
+   },
+   "name": "FinalBurn Neo - PC-Engine Games",
+   "seed": "fbneo",
+   "date": "",
+   "version": null,
+   "expected": {
+    "path": "Emulators/FinalBurnNeo/roms/pce",
+    "target": "Emulators/FinalBurnNeo/roms/pce/FinalBurn Neo PC-Engine Games.dat"
+   }
+  },
+  {
+   "file": "FinalBurn Neo SNES Games.dat",
+   "kind": "file",
+   "class": "FbneoDat",
+   "header": {
+    "name": "FinalBurn Neo - SNES Games",
+    "description": "FinalBurn Neo v1.0.0.03 SNES Games",
+    "category": "Standard DatFile",
+    "version": "1.0.0.03",
+    "author": "FinalBurn Neo",
+    "homepage": "https://neo-source.com/",
+    "url": "https://neo-source.com/",
+    "clrmamepro": {
+     "@forcenodump": "ignore"
+    }
+   },
+   "name": "FinalBurn Neo - SNES Games",
+   "seed": "fbneo",
+   "date": "",
+   "version": null,
+   "expected": {
+    "path": "Emulators/FinalBurnNeo/roms/snes",
+    "target": "Emulators/FinalBurnNeo/roms/snes/FinalBurn Neo SNES Games.dat"
+   }
+  },
+  {
+   "file": "FinalBurn Neo Sega 32X Games.dat",
+   "kind": "file",
+   "class": "FbneoDat",
+   "header": {
+    "name": "FinalBurn Neo - Sega 32X Games",
+    "description": "FinalBurn Neo v1.0.0.03 Sega 32X Games",
+    "category": "Standard DatFile",
+    "version": "1.0.0.03",
+    "author": "FinalBurn Neo",
+    "homepage": "https://neo-source.com/",
+    "url": "https://neo-source.com/",
+    "clrmamepro": {
+     "@forcenodump": "ignore"
+    }
+   },
+   "name": "FinalBurn Neo - Sega 32X Games",
+   "seed": "fbneo",
+   "date": "",
+   "version": null,
+   "expected": {
+    "path": "Emulators/FinalBurnNeo/roms/32x",
+    "target": "Emulators/FinalBurnNeo/roms/32x/FinalBurn Neo Sega 32X Games.dat"
+   }
+  },
+  {
+   "file": "FinalBurn Neo Sega SG-1000 Games.dat",
+   "kind": "file",
+   "class": "FbneoDat",
+   "header": {
+    "name": "FinalBurn Neo - Sega SG-1000 Games",
+    "description": "FinalBurn Neo v1.0.0.03 Sega SG-1000 Games",
+    "category": "Standard DatFile",
+    "version": "1.0.0.03",
+    "author": "FinalBurn Neo",
+    "homepage": "https://neo-source.com/",
+    "url": "https://neo-source.com/",
+    "clrmamepro": {
+     "@forcenodump": "ignore"
+    }
+   },
+   "name": "FinalBurn Neo - Sega SG-1000 Games",
+   "seed": "fbneo",
+   "date": "",
+   "version": null,
+   "expected": {
+    "path": "Emulators/FinalBurnNeo/roms/sg1000",
+    "target": "Emulators/FinalBurnNeo/roms/sg1000/FinalBurn Neo Sega SG-1000 Games.dat"
+   }
+  },
+  {
+   "file": "FinalBurn Neo SuprGrafx Games.dat",
+   "kind": "file",
+   "class": "FbneoDat",
+   "header": {
+    "name": "FinalBurn Neo - SuprGrafx Games",
+    "description": "FinalBurn Neo v1.0.0.03 SuprGrafx Games",
+    "category": "Standard DatFile",
+    "version": "1.0.0.03",
+    "author": "FinalBurn Neo",
+    "homepage": "https://neo-source.com/",
+    "url": "https://neo-source.com/",
+    "clrmamepro": {
+     "@forcenodump": "ignore"
+    }
+   },
+   "name": "FinalBurn Neo - SuprGrafx Games",
+   "seed": "fbneo",
+   "date": "",
+   "version": null,
+   "expected": {
+    "path": "Emulators/FinalBurnNeo/roms/sgx",
+    "target": "Emulators/FinalBurnNeo/roms/sgx/FinalBurn Neo SuprGrafx Games.dat"
+   }
+  },
+  {
+   "file": "FinalBurn Neo TurboGrafx 16 Games.dat",
+   "kind": "file",
+   "class": "FbneoDat",
+   "header": {
+    "name": "FinalBurn Neo - TurboGrafx 16 Games",
+    "description": "FinalBurn Neo v1.0.0.03 TurboGrafx 16 Games",
+    "category": "Standard DatFile",
+    "version": "1.0.0.03",
+    "author": "FinalBurn Neo",
+    "homepage": "https://neo-source.com/",
+    "url": "https://neo-source.com/",
+    "clrmamepro": {
+     "@forcenodump": "ignore"
+    }
+   },
+   "name": "FinalBurn Neo - TurboGrafx 16 Games",
+   "seed": "fbneo",
+   "date": "",
+   "version": null,
+   "expected": {
+    "path": "Emulators/FinalBurnNeo/roms/tg16",
+    "target": "Emulators/FinalBurnNeo/roms/tg16/FinalBurn Neo TurboGrafx 16 Games.dat"
+   }
+  },
+  {
+   "file": "FinalBurn Neo ZX Spectrum Games.dat",
+   "kind": "file",
+   "class": "FbneoDat",
+   "header": {
+    "name": "FinalBurn Neo - ZX Spectrum Games",
+    "description": "FinalBurn Neo v1.0.0.03 ZX Spectrum Games",
+    "category": "Standard DatFile",
+    "version": "1.0.0.03",
+    "author": "FinalBurn Neo",
+    "homepage": "https://neo-source.com/",
+    "url": "https://neo-source.com/",
+    "clrmamepro": {
+     "@forcenodump": "ignore"
+    }
+   },
+   "name": "FinalBurn Neo - ZX Spectrum Games",
+   "seed": "fbneo",
+   "date": "",
+   "version": null,
+   "expected": {
+    "path": "Emulators/FinalBurnNeo/roms/spectrum",
+    "target": "Emulators/FinalBurnNeo/roms/spectrum/FinalBurn Neo ZX Spectrum Games.dat"
+   }
+  }
+ ]
+}
