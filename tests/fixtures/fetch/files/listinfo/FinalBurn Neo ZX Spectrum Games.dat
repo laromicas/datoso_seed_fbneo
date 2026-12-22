@@ -1,0 +1,63 @@
+<?xml version="1.0"?>
+<!DOCTYPE datafile PUBLIC "-//FinalBurn Neo//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+
+<datafile>
+	<header>
+		<name>FinalBurn Neo - ZX Spectrum Games</name>
+		<description>FinalBurn Neo v1.0.0.03 ZX Spectrum Games</description>
+		<category>Standard DatFile</category>
+		<version>1.0.0.03</version>
+		<author>FinalBurn Neo</author>
+		<homepage>https://neo-source.com/</homepage>
+		<url>https://neo-source.com/</url>
+		<clrmamepro forcenodump="ignore"/>
+	</header>
+	<game name="oo48" romof="spectrum" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew, AY Sound supported</comment>
+		<description>--=O O=-- (48K) (HB, v1.1)</description>
+		<year>2025</year>
+		<manufacturer>Briefer666</manufacturer>
+		<rom name="--=O O=-- v1.1 48K-AY (2025-26)(Briefer666).tap" size="39393" crc="bcbf0d46"/>
+		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="licencetokill128" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<description>007 - Licence to Kill (128K)</description>
+		<year>1989</year>
+		<manufacturer>Domark</manufacturer>
+		<rom name="007 - Licence to Kill 128K (1989)(Domark).tzx" size="48674" crc="4d96e941"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="licencetokill48" cloneof="licencetokill128" romof="licencetokill128" sourcefile="spectrum/d_spectrum.cpp">
+		<description>007 - Licence to Kill (48K)</description>
+		<year>1989</year>
+		<manufacturer>Domark</manufacturer>
+		<rom name="007 - Licence to Kill 48K (1989)(Domark).tzx" size="48159" crc="e99d79c2"/>
+		<rom name="spectrum.rom" size="16384" crc="ddee531f"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="007liveandletdie" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<description>007 - Live and Let Die (48K-128K)</description>
+		<year>1988</year>
+		<manufacturer>Domark</manufacturer>
+		<rom name="007 - Live and Let Die 48K-128K (1988)(Domark).tap" size="62379" crc="5f21da6b"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="livingdaylights" romof="spectrum" sourcefile="spectrum/d_spectrum.cpp">
+		<description>007 - The Living Daylights (48K)</description>
+		<year>1987</year>
+		<manufacturer>Domark</manufacturer>
+		<rom name="007 - The Living Daylights 48K (1987)(Domark).tzx" size="38857" crc="a335aa86"/>
+		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+</datafile>
