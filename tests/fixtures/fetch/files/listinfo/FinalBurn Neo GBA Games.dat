@@ -1,0 +1,61 @@
+<?xml version="1.0"?>
+<!DOCTYPE datafile PUBLIC "-//FinalBurn Neo//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+
+<datafile>
+	<header>
+		<name>FinalBurn Neo - GBA Games</name>
+		<description>FinalBurn Neo v1.0.0.03 GBA Games</description>
+		<category>Standard DatFile</category>
+		<version>1.0.0.03</version>
+		<author>FinalBurn Neo</author>
+		<homepage>https://neo-source.com/</homepage>
+		<url>https://neo-source.com/</url>
+		<clrmamepro forcenodump="ignore"/>
+	</header>
+	<game name="007eon" romof="gba" sourcefile="gba/d_gba.cpp">
+		<description>007 - Everything or Nothing (Europe, USA)</description>
+		<year>2003</year>
+		<manufacturer>Electronic Arts</manufacturer>
+		<rom name="agb-bjbp-0.u1" size="8388608" crc="9d4f1e18"/>
+		<rom name="gba_bios.bin" merge="gba_bios.bin" size="16384" crc="81977335"/>
+		<video type="raster" orientation="horizontal" width="240" height="160" aspectx="3" aspecty="2"/>
+		<driver status="good"/>
+	</game>
+	<game name="007eonj" cloneof="007eon" romof="007eon" sourcefile="gba/d_gba.cpp">
+		<description>007 - Everything or Nothing (Japan)</description>
+		<year>2003</year>
+		<manufacturer>Electronic Arts</manufacturer>
+		<rom name="007 - everything or nothing (japan).bin" size="8388608" crc="caf2e99f"/>
+		<rom name="gba_bios.bin" merge="gba_bios.bin" size="16384" crc="81977335"/>
+		<video type="raster" orientation="horizontal" width="240" height="160" aspectx="3" aspecty="2"/>
+		<driver status="good"/>
+	</game>
+	<game name="007night" romof="gba" sourcefile="gba/d_gba.cpp">
+		<description>007 - NightFire (Europe, USA)</description>
+		<year>2003</year>
+		<manufacturer>Electronic Arts</manufacturer>
+		<rom name="agb-a7op-0.u1" size="8388608" crc="56c83c16"/>
+		<rom name="gba_bios.bin" merge="gba_bios.bin" size="16384" crc="81977335"/>
+		<video type="raster" orientation="horizontal" width="240" height="160" aspectx="3" aspecty="2"/>
+		<driver status="good"/>
+	</game>
+	<game name="100boxesp" romof="gba" sourcefile="gba/d_gba.cpp">
+		<comment>Homebrew</comment>
+		<description>100 Boxes Puzzle (HB)</description>
+		<year>2009</year>
+		<manufacturer>Kyoufu Kawa</manufacturer>
+		<rom name="100 Boxes Puzzle (2009)(Kyoufu Kawa).gba" size="39944" crc="15ed9e65"/>
+		<rom name="gba_bios.bin" merge="gba_bios.bin" size="16384" crc="81977335"/>
+		<video type="raster" orientation="horizontal" width="240" height="160" aspectx="3" aspecty="2"/>
+		<driver status="good"/>
+	</game>
+	<game name="2disnspt" romof="gba" sourcefile="gba/d_gba.cpp">
+		<description>2 Disney Games: Disney Sports - Football + Disney Sports - Skateboarding (Europe)</description>
+		<year>200?</year>
+		<manufacturer>Disney Interactive</manufacturer>
+		<rom name="2 disney games - disney sports - football + disney sports - skateboarding (europe) (en,fr,de,es,it).bin" size="33554432" crc="c8cdb4ed"/>
+		<rom name="gba_bios.bin" merge="gba_bios.bin" size="16384" crc="81977335"/>
+		<video type="raster" orientation="horizontal" width="240" height="160" aspectx="3" aspecty="2"/>
+		<driver status="good"/>
+	</game>
+</datafile>

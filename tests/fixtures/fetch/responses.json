@@ -1,0 +1,40 @@
+{
+ "seed": "fbneo",
+ "captured": "2026-12-22",
+ "notes": "libretro: the repository archive with three DATs. finalburnneo: the emulator is not recorded (it is run); \"emulator\" maps each -listinfo switch to the DAT it writes, cut.",
+ "responses": [
+  {
+   "url": "https://github.com/libretro/FBNeo/archive/refs/heads/master.zip",
+   "status": 200,
+   "headers": {
+    "content-disposition": "attachment; filename=FBNeo-master.zip",
+    "Content-Type": "application/zip",
+    "ETag": "\"9355204755f85e8cfcd3eeaaab5b0010237b7f7eea0efbec69fba8493154b13d\""
+   },
+   "body": "files/FBNeo-master.zip"
+  }
+ ],
+ "emulator": {
+  "-listinfo": "files/listinfo/FinalBurn Neo Arcade Games.dat",
+  "-listinfo32xonly": "files/listinfo/FinalBurn Neo Sega 32X Games.dat",
+  "-listinfoastrocadeonly": "files/listinfo/FinalBurn Neo Astrocade Home Computer Games.dat",
+  "-listinfoatari2600only": "files/listinfo/FinalBurn Neo Atari 2600 Games.dat",
+  "-listinfochannelfonly": "files/listinfo/FinalBurn Neo Fairchild Channel F Games.dat",
+  "-listinfocolecoonly": "files/listinfo/FinalBurn Neo ColecoVision Games.dat",
+  "-listinfofdsonly": "files/listinfo/FinalBurn Neo FDS Games.dat",
+  "-listinfogbaonly": "files/listinfo/FinalBurn Neo GBA Games.dat",
+  "-listinfoggonly": "files/listinfo/FinalBurn Neo Game Gear Games.dat",
+  "-listinfomdonly": "files/listinfo/FinalBurn Neo Megadrive Games.dat",
+  "-listinfomsxonly": "files/listinfo/FinalBurn Neo MSX 1 Games.dat",
+  "-listinfoneogeoonly": "files/listinfo/FinalBurn Neo Neo Geo Games.dat",
+  "-listinfonesonly": "files/listinfo/FinalBurn Neo NES Games.dat",
+  "-listinfongponly": "files/listinfo/FinalBurn Neo Neo Geo Pocket Games.dat",
+  "-listinfopceonly": "files/listinfo/FinalBurn Neo PC-Engine Games.dat",
+  "-listinfosg1000only": "files/listinfo/FinalBurn Neo Sega SG-1000 Games.dat",
+  "-listinfosgxonly": "files/listinfo/FinalBurn Neo SuprGrafx Games.dat",
+  "-listinfosmsonly": "files/listinfo/FinalBurn Neo Master System Games.dat",
+  "-listinfosnesonly": "files/listinfo/FinalBurn Neo SNES Games.dat",
+  "-listinfospectrumonly": "files/listinfo/FinalBurn Neo ZX Spectrum Games.dat",
+  "-listinfotg16only": "files/listinfo/FinalBurn Neo TurboGrafx 16 Games.dat"
+ }
+}

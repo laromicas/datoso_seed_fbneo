@@ -1,0 +1,57 @@
+<?xml version="1.0"?>
+<!DOCTYPE datafile PUBLIC "-//FinalBurn Neo//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+
+<datafile>
+	<header>
+		<name>FinalBurn Neo - Sega SG-1000 Games</name>
+		<description>FinalBurn Neo v1.0.0.03 Sega SG-1000 Games</description>
+		<category>Standard DatFile</category>
+		<version>1.0.0.03</version>
+		<author>FinalBurn Neo</author>
+		<homepage>https://neo-source.com/</homepage>
+		<url>https://neo-source.com/</url>
+		<clrmamepro forcenodump="ignore"/>
+	</header>
+	<game name="jb007a" cloneof="jb007" romof="jb007" sourcefile="sg1000/d_sg1000.cpp">
+		<description>007 James Bond (Japan, v2.6, OMV)</description>
+		<year>1984</year>
+		<manufacturer>Tsukuda Original</manufacturer>
+		<rom name="007 James Bond (Japan, v2.6, OMV)(1984)(Tsukuda Original).sg" size="40960" crc="a8b5b57f"/>
+		<video type="raster" orientation="horizontal" width="272" height="228" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="jb007" sourcefile="sg1000/d_sg1000.cpp">
+		<description>007 James Bond (Japan, v2.7, OMV)</description>
+		<year>1984</year>
+		<manufacturer>Tsukuda Original</manufacturer>
+		<rom name="007 James Bond (Japan, v2.7, OMV)(1984)(Tsukuda Original).sg" size="16384" crc="90160849"/>
+		<video type="raster" orientation="horizontal" width="272" height="228" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="jb007t" cloneof="jb007" romof="jb007" sourcefile="sg1000/d_sg1000.cpp">
+		<description>007 James Bond (Taiwan)</description>
+		<year>198?</year>
+		<manufacturer>Aaronix</manufacturer>
+		<rom name="007 James Bond (Taiwan)(198x)(Aaronix).sg" size="16384" crc="76d6c64d"/>
+		<video type="raster" orientation="horizontal" width="272" height="228" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="aerial" sourcefile="sg1000/d_sg1000.cpp">
+		<comment>Homebrew</comment>
+		<description>Aerial (HB)</description>
+		<year>2022</year>
+		<manufacturer>Inufuto</manufacturer>
+		<rom name="Aerial (2022)(Inufuto).sg" size="10750" crc="87e4f535"/>
+		<video type="raster" orientation="horizontal" width="272" height="228" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="antiair" sourcefile="sg1000/d_sg1000.cpp">
+		<comment>Homebrew</comment>
+		<description>AntiAir (HB)</description>
+		<year>2024</year>
+		<manufacturer>Inufuto</manufacturer>
+		<rom name="AntiAir (2024)(Inufuto).sg" size="8107" crc="948599bd"/>
+		<video type="raster" orientation="horizontal" width="272" height="228" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+</datafile>

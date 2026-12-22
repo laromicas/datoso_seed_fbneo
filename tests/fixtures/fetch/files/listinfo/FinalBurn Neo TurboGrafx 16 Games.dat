@@ -1,0 +1,55 @@
+<?xml version="1.0"?>
+<!DOCTYPE datafile PUBLIC "-//FinalBurn Neo//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+
+<datafile>
+	<header>
+		<name>FinalBurn Neo - TurboGrafx 16 Games</name>
+		<description>FinalBurn Neo v1.0.0.03 TurboGrafx 16 Games</description>
+		<category>Standard DatFile</category>
+		<version>1.0.0.03</version>
+		<author>FinalBurn Neo</author>
+		<homepage>https://neo-source.com/</homepage>
+		<url>https://neo-source.com/</url>
+		<clrmamepro forcenodump="ignore"/>
+	</header>
+	<game name="aeroblst" sourcefile="pce/d_pce.cpp">
+		<description>Aero Blasters (USA)</description>
+		<year>1990</year>
+		<manufacturer>NEC - Hudson Soft</manufacturer>
+		<rom name="Aero Blasters (USA)(1990)(NEC - Hudson Soft).pce" size="524288" crc="b03e0b32"/>
+		<video type="raster" orientation="horizontal" width="1024" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="airzonk" sourcefile="pce/d_pce.cpp">
+		<description>Air Zonk (USA)</description>
+		<year>1992</year>
+		<manufacturer>Hudson Soft</manufacturer>
+		<rom name="Air Zonk (USA)(1992)(Hudson Soft).pce" size="524288" crc="933d5bcc"/>
+		<video type="raster" orientation="horizontal" width="1024" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="acrush" sourcefile="pce/d_pce.cpp">
+		<description>Alien Crush (USA)</description>
+		<year>1989</year>
+		<manufacturer>NEC - Hudson Soft</manufacturer>
+		<rom name="Alien Crush (USA)(1989)(NEC, Hudson Soft).pce" size="262144" crc="ea488494"/>
+		<video type="raster" orientation="horizontal" width="1024" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="ballistx" sourcefile="pce/d_pce.cpp">
+		<description>Ballistix (USA)</description>
+		<year>1991</year>
+		<manufacturer>NEC - Psygnosis</manufacturer>
+		<rom name="Ballistix (USA)(1991)(NEC - Psygnosis).pce" size="262144" crc="420fa189"/>
+		<video type="raster" orientation="horizontal" width="1024" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="batlroyl" sourcefile="pce/d_pce.cpp">
+		<description>Battle Royale (USA)</description>
+		<year>1990</year>
+		<manufacturer>NEC</manufacturer>
+		<rom name="Battle Royale (USA)(1990)(NEC).pce" size="524288" crc="e70b01af"/>
+		<video type="raster" orientation="horizontal" width="1024" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+</datafile>

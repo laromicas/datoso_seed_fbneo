@@ -1,0 +1,57 @@
+<?xml version="1.0"?>
+<!DOCTYPE datafile PUBLIC "-//FinalBurn Neo//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+
+<datafile>
+	<header>
+		<name>FinalBurn Neo - Atari 2600 Games</name>
+		<description>FinalBurn Neo v1.0.0.03 Atari 2600 Games</description>
+		<category>Standard DatFile</category>
+		<version>1.0.0.03</version>
+		<author>FinalBurn Neo</author>
+		<homepage>https://neo-source.com/</homepage>
+		<url>https://neo-source.com/</url>
+		<clrmamepro forcenodump="ignore"/>
+	</header>
+	<game name="1942" sourcefile="atari/d_atari2600.cpp">
+		<comment>Homebrew, SARA Superchip (128 bytes extra RAM)</comment>
+		<description>1942 (HB)</description>
+		<year>2022</year>
+		<manufacturer>Al-Nafuur</manufacturer>
+		<rom name="1942 (2022)(Al-Nafuur).bin" size="32768" crc="cda8739e"/>
+		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="3dtictac" sourcefile="atari/d_atari2600.cpp">
+		<description>3-D Tic-Tac-Toe (USA)</description>
+		<year>1978</year>
+		<manufacturer>Atari</manufacturer>
+		<rom name="3-D Tic-Tac-Toe (USA)(1978)(Atari).bin" size="2048" crc="58805709"/>
+		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="aardvark" sourcefile="atari/d_atari2600.cpp">
+		<comment>Homebrew, SARA Superchip (128 bytes extra RAM)</comment>
+		<description>Aardvark (HB)</description>
+		<year>2019</year>
+		<manufacturer>Oscar Toledo G.</manufacturer>
+		<rom name="Aardvark (2019)(Oscar Toledo G.).bin" size="32768" crc="3a6ca45b"/>
+		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="abrete" sourcefile="atari/d_atari2600.cpp">
+		<description>Abre-te, Sesamo! (Brazil, Unl)</description>
+		<year>1983</year>
+		<manufacturer>CCE</manufacturer>
+		<rom name="Abre-te, Sesamo! (Brazil, Unl)(1983)(CCE).bin" size="4096" crc="8cf511a4"/>
+		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="decathln" sourcefile="atari/d_atari2600.cpp">
+		<description>Activision Decathlon, The (USA)</description>
+		<year>1983</year>
+		<manufacturer>Activision</manufacturer>
+		<rom name="Activision Decathlon, The (USA)(1983)(Activision).bin" size="8192" crc="3feb39b1"/>
+		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+</datafile>

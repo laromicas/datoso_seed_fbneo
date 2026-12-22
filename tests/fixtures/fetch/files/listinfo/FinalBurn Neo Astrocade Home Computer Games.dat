@@ -1,0 +1,63 @@
+<?xml version="1.0"?>
+<!DOCTYPE datafile PUBLIC "-//FinalBurn Neo//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+
+<datafile>
+	<header>
+		<name>FinalBurn Neo - Astrocade Home Computer Games</name>
+		<description>FinalBurn Neo v1.0.0.03 Astrocade Home Computer Games</description>
+		<category>Standard DatFile</category>
+		<version>1.0.0.03</version>
+		<author>FinalBurn Neo</author>
+		<homepage>https://neo-source.com/</homepage>
+		<url>https://neo-source.com/</url>
+		<clrmamepro forcenodump="ignore"/>
+	</header>
+	<game name="280zzap" romof="astrocde" sourcefile="pre90s/d_astrocde.cpp">
+		<description>280 Zzzap / Dodgem (USA)</description>
+		<year>1978</year>
+		<manufacturer>Bally</manufacturer>
+		<rom name="280 Zzzap - Dodgem (1978)(Bally).bin" size="2048" crc="e4d285e5"/>
+		<rom name="astro.bin" merge="astro.bin" size="8192" crc="ebc77f3a"/>
+		<video type="raster" orientation="horizontal" width="352" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="adssm" romof="astrocde" sourcefile="pre90s/d_astrocde.cpp">
+		<comment>Prototype</comment>
+		<description>ADS System Monitor (Prototype)</description>
+		<year>19??</year>
+		<manufacturer>&lt;unknown&gt;</manufacturer>
+		<rom name="ADS System Monitor (Proto)(19xx).bin" size="2048" crc="b8d4df61"/>
+		<rom name="astro.bin" merge="astro.bin" size="8192" crc="ebc77f3a"/>
+		<video type="raster" orientation="horizontal" width="352" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="amazmaze" romof="astrocde" sourcefile="pre90s/d_astrocde.cpp">
+		<description>Amazing Maze / Tic-Tac-Toe (USA)</description>
+		<year>1978</year>
+		<manufacturer>Bally</manufacturer>
+		<rom name="Amazing Maze - Tic-Tac-Toe (1978)(Bally).bin" size="2048" crc="cd57c485"/>
+		<rom name="astro.bin" merge="astro.bin" size="8192" crc="ebc77f3a"/>
+		<video type="raster" orientation="horizontal" width="352" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="artiduelp1" cloneof="artiduel" romof="artiduel" sourcefile="pre90s/d_astrocde.cpp">
+		<comment>Prototype</comment>
+		<description>Artillery Duel (Prototype)</description>
+		<year>1982</year>
+		<manufacturer>Xonox</manufacturer>
+		<rom name="Artillery Duel (Proto)(1982)(Xonox).bin" size="4096" crc="2227f488"/>
+		<rom name="astro.bin" merge="astro.bin" size="8192" crc="ebc77f3a"/>
+		<video type="raster" orientation="horizontal" width="352" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="artiduelp3" cloneof="artiduel" romof="artiduel" sourcefile="pre90s/d_astrocde.cpp">
+		<comment>Prototype</comment>
+		<description>Artillery Duel (Prototype, Alt 2)</description>
+		<year>1982</year>
+		<manufacturer>Xonox</manufacturer>
+		<rom name="Artillery Duel (Proto, Alt 2)(1982)(Xonox).bin" size="2048" crc="2521a6ec"/>
+		<rom name="astro.bin" merge="astro.bin" size="8192" crc="ebc77f3a"/>
+		<video type="raster" orientation="horizontal" width="352" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+</datafile>

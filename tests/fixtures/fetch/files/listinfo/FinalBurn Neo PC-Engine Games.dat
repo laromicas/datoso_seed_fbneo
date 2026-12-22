@@ -1,0 +1,55 @@
+<?xml version="1.0"?>
+<!DOCTYPE datafile PUBLIC "-//FinalBurn Neo//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+
+<datafile>
+	<header>
+		<name>FinalBurn Neo - PC-Engine Games</name>
+		<description>FinalBurn Neo v1.0.0.03 PC-Engine Games</description>
+		<category>Standard DatFile</category>
+		<version>1.0.0.03</version>
+		<author>FinalBurn Neo</author>
+		<homepage>https://neo-source.com/</homepage>
+		<url>https://neo-source.com/</url>
+		<clrmamepro forcenodump="ignore"/>
+	</header>
+	<game name="1943kai" sourcefile="pce/d_pce.cpp">
+		<description>1943 Kai (Japan)</description>
+		<year>1991</year>
+		<manufacturer>Naxat Soft</manufacturer>
+		<rom name="1943 Kai (Japan)(1991)(Naxat Soft).pce" size="524288" crc="fde08d6d"/>
+		<video type="raster" orientation="horizontal" width="1024" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="21emon" sourcefile="pce/d_pce.cpp">
+		<description>21 Emon: Mezase Hotel ou!! (Japan)</description>
+		<year>1994</year>
+		<manufacturer>NEC Home Electronics</manufacturer>
+		<rom name="21 Emon - Mezase Hotel Ou!! (japan)(1994)(NEC Home Electronics).pce" size="524288" crc="73614660"/>
+		<video type="raster" orientation="horizontal" width="1024" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="advislnd" sourcefile="pce/d_pce.cpp">
+		<description>Adventure Island (Japan)</description>
+		<year>1991</year>
+		<manufacturer>Hudson Soft</manufacturer>
+		<rom name="Adventure Island (Japan)(1991)(Hudson Soft).pce" size="262144" crc="8e71d4f3"/>
+		<video type="raster" orientation="horizontal" width="1024" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="aeroblst" sourcefile="pce/d_pce.cpp">
+		<description>Aero Blasters (Japan)</description>
+		<year>1990</year>
+		<manufacturer>Hudson Soft</manufacturer>
+		<rom name="Aero Blasters (Japan)(1990)(Hudson Soft).pce" size="524288" crc="25be2b81"/>
+		<video type="raster" orientation="horizontal" width="1024" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="aburner2" sourcefile="pce/d_pce.cpp">
+		<description>After Burner II (Japan)</description>
+		<year>1990</year>
+		<manufacturer>NEC Avenue</manufacturer>
+		<rom name="After Burner II (Japan)(1990)(NEC Avenue).pce" size="524288" crc="ca72a828"/>
+		<video type="raster" orientation="horizontal" width="1024" height="232" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+</datafile>

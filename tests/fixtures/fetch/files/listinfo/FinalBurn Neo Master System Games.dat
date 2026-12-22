@@ -1,0 +1,57 @@
+<?xml version="1.0"?>
+<!DOCTYPE datafile PUBLIC "-//FinalBurn Neo//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+
+<datafile>
+	<header>
+		<name>FinalBurn Neo - Master System Games</name>
+		<description>FinalBurn Neo v1.0.0.03 Master System Games</description>
+		<category>Standard DatFile</category>
+		<version>1.0.0.03</version>
+		<author>FinalBurn Neo</author>
+		<homepage>https://neo-source.com/</homepage>
+		<url>https://neo-source.com/</url>
+		<clrmamepro forcenodump="ignore"/>
+	</header>
+	<game name="2048sms" sourcefile="sms/d_sms.cpp">
+		<comment>Homebrew</comment>
+		<description>2048-SMS! (HB)</description>
+		<year>2014</year>
+		<manufacturer>Sanqui</manufacturer>
+		<rom name="2048-SMS! (2014)(Sanqui).sms" size="32768" crc="4b7a237d"/>
+		<video type="raster" orientation="horizontal" width="256" height="192" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="4pak" sourcefile="sms/d_sms.cpp">
+		<description>4 PAK All Action (Australia)</description>
+		<year>1995</year>
+		<manufacturer>HES</manufacturer>
+		<rom name="4 PAK All Action (Australia)(1995)(HES).sms" size="1048576" crc="a67f2a5c"/>
+		<video type="raster" orientation="horizontal" width="256" height="192" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="4lexkiddnw" sourcefile="sms/d_sms.cpp">
+		<comment>Hack, Homebrew</comment>
+		<description>4lex Kidd in Nightmare World (GlobalHack)</description>
+		<year>2023</year>
+		<manufacturer>pinkeyeFR</manufacturer>
+		<rom name="4lex Kidd in Nightmare World (GlobalHack)(2023)(pinkeyeFR).sms" size="524288" crc="d2586223"/>
+		<video type="raster" orientation="horizontal" width="256" height="192" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="94swc" sourcefile="sms/d_sms.cpp">
+		<description>94 Super World Cup Soccer (Korea)</description>
+		<year>1994</year>
+		<manufacturer>Daou Infosys</manufacturer>
+		<rom name="94 Super World Cup Soccer (Korea)(1994)(Daou Infosys).sms" size="262144" crc="060d6a7c"/>
+		<video type="raster" orientation="horizontal" width="256" height="192" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="aceoface" sourcefile="sms/d_sms.cpp">
+		<description>Ace of Aces (Euro)</description>
+		<year>1991</year>
+		<manufacturer>Sega</manufacturer>
+		<rom name="Ace of Aces (Euro)(1991)(Sega).sms" size="262144" crc="887d9f6b"/>
+		<video type="raster" orientation="horizontal" width="256" height="192" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+</datafile>

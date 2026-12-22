@@ -1,0 +1,153 @@
+<?xml version="1.0"?>
+<!DOCTYPE datafile PUBLIC "-//FinalBurn Neo//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+
+<datafile>
+	<header>
+		<name>FinalBurn Neo - Neo Geo Games</name>
+		<description>FinalBurn Neo v1.0.0.03 Neo Geo Games</description>
+		<category>Standard DatFile</category>
+		<version>1.0.0.03</version>
+		<author>FinalBurn Neo</author>
+		<homepage>https://neo-source.com/</homepage>
+		<url>https://neo-source.com/</url>
+		<clrmamepro forcenodump="ignore"/>
+	</header>
+	<game name="19yyo" cloneof="19yy" romof="19yy" sourcefile="neogeo/d_neogeo.cpp">
+		<comment>Hack</comment>
+		<description>19YY (Neo CD conversion, ADK World)(Original release)</description>
+		<year>2022</year>
+		<manufacturer>hack</manufacturer>
+		<rom name="19yy-p1.p1" merge="19yy-p1.p1" size="2097152" crc="59374c47"/>
+		<rom name="19yy-s1.s1" merge="19yy-s1.s1" size="131072" crc="219b6f40"/>
+		<rom name="19yy-c1.c1" merge="19yy-c1.c1" size="4194304" crc="622719d5"/>
+		<rom name="19yy-c2.c2" merge="19yy-c2.c2" size="4194304" crc="41b07be5"/>
+		<rom name="19yy-m1o.m1" size="131072" crc="636d8ac8"/>
+		<rom name="19yy-v1o.v1" size="4194304" crc="7bb79a6a"/>
+		<rom name="19yy-v2o.v2" size="2097152" crc="1908a7ce"/>
+		<rom name="sp-s3.sp1" merge="sp-s3.sp1" size="131072" crc="91b64be3"/>
+		<rom name="sp-s2.sp1" merge="sp-s2.sp1" size="131072" crc="9036d879"/>
+		<rom name="sp-s.sp1" merge="sp-s.sp1" size="131072" crc="c7f2fa45"/>
+		<rom name="sp-u2.sp1" merge="sp-u2.sp1" size="131072" crc="e72943de"/>
+		<rom name="sp1-u2" merge="sp1-u2" size="131072" crc="62f021f4"/>
+		<rom name="sp-e.sp1" merge="sp-e.sp1" size="131072" crc="2723a5b5"/>
+		<rom name="sp1-u4.bin" merge="sp1-u4.bin" size="131072" crc="1179a30f"/>
+		<rom name="sp1-u3.bin" merge="sp1-u3.bin" size="131072" crc="2025b7a2"/>
+		<rom name="vs-bios.rom" merge="vs-bios.rom" size="131072" crc="f0e8f27d"/>
+		<rom name="sp-j2.sp1" merge="sp-j2.sp1" size="131072" crc="acede59c"/>
+		<rom name="sp1.jipan.1024" merge="sp1.jipan.1024" size="131072" crc="9fb0abe4"/>
+		<rom name="sp-45.sp1" merge="sp-45.sp1" size="524288" crc="03cc9f6a"/>
+		<rom name="sp-j3.sp1" merge="sp-j3.sp1" size="524288" crc="486cb450"/>
+		<video type="raster" orientation="horizontal" width="304" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="19yy" romof="neogeo" sourcefile="neogeo/d_neogeo.cpp">
+		<comment>Hack</comment>
+		<description>19YY (Neo CD conversion, ADK World)</description>
+		<year>2022</year>
+		<manufacturer>hack</manufacturer>
+		<rom name="19yy-p1.p1" size="2097152" crc="59374c47"/>
+		<rom name="19yy-s1.s1" size="131072" crc="219b6f40"/>
+		<rom name="19yy-c1.c1" size="4194304" crc="622719d5"/>
+		<rom name="19yy-c2.c2" size="4194304" crc="41b07be5"/>
+		<rom name="19yy-m1.m1" size="131072" crc="8e05762a"/>
+		<rom name="19yy-v1.v1" size="8388608" crc="944146c2"/>
+		<rom name="19yy-v2.v2" size="8388608" crc="a4bafe45"/>
+		<rom name="sp-s3.sp1" merge="sp-s3.sp1" size="131072" crc="91b64be3"/>
+		<rom name="sp-s2.sp1" merge="sp-s2.sp1" size="131072" crc="9036d879"/>
+		<rom name="sp-s.sp1" merge="sp-s.sp1" size="131072" crc="c7f2fa45"/>
+		<rom name="sp-u2.sp1" merge="sp-u2.sp1" size="131072" crc="e72943de"/>
+		<rom name="sp1-u2" merge="sp1-u2" size="131072" crc="62f021f4"/>
+		<rom name="sp-e.sp1" merge="sp-e.sp1" size="131072" crc="2723a5b5"/>
+		<rom name="sp1-u4.bin" merge="sp1-u4.bin" size="131072" crc="1179a30f"/>
+		<rom name="sp1-u3.bin" merge="sp1-u3.bin" size="131072" crc="2025b7a2"/>
+		<rom name="vs-bios.rom" merge="vs-bios.rom" size="131072" crc="f0e8f27d"/>
+		<rom name="sp-j2.sp1" merge="sp-j2.sp1" size="131072" crc="acede59c"/>
+		<rom name="sp1.jipan.1024" merge="sp1.jipan.1024" size="131072" crc="9fb0abe4"/>
+		<rom name="sp-45.sp1" merge="sp-45.sp1" size="524288" crc="03cc9f6a"/>
+		<rom name="sp-j3.sp1" merge="sp-j3.sp1" size="524288" crc="486cb450"/>
+		<video type="raster" orientation="horizontal" width="304" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="2020bbcd" cloneof="2020bb" romof="2020bb" sourcefile="neogeo/d_neogeo.cpp">
+		<comment>Hack</comment>
+		<description>2020 Super Baseball (Neo CD conversion)</description>
+		<year>1991</year>
+		<manufacturer>hack</manufacturer>
+		<rom name="030-p1ch.p1" size="524288" crc="e13d8a8a"/>
+		<rom name="030-s1.s1" merge="030-s1.s1" size="131072" crc="7015b8fc"/>
+		<rom name="030-c1.c1" merge="030-c1.c1" size="1048576" crc="4f5e19bd"/>
+		<rom name="030-c2.c2" merge="030-c2.c2" size="1048576" crc="d6314bf0"/>
+		<rom name="030-c3.c3" merge="030-c3.c3" size="1048576" crc="47fddfee"/>
+		<rom name="030-c4.c4" merge="030-c4.c4" size="1048576" crc="780d1c4e"/>
+		<rom name="030-m1ch.m1" size="65536" crc="124d7b4f"/>
+		<rom name="030-v1ch.v1" size="1048576" crc="d725a649"/>
+		<rom name="030-v2.v2" merge="030-v2.v2" size="1048576" crc="54994455"/>
+		<rom name="sp-s3.sp1" merge="sp-s3.sp1" size="131072" crc="91b64be3"/>
+		<rom name="sp-s2.sp1" merge="sp-s2.sp1" size="131072" crc="9036d879"/>
+		<rom name="sp-s.sp1" merge="sp-s.sp1" size="131072" crc="c7f2fa45"/>
+		<rom name="sp-u2.sp1" merge="sp-u2.sp1" size="131072" crc="e72943de"/>
+		<rom name="sp1-u2" merge="sp1-u2" size="131072" crc="62f021f4"/>
+		<rom name="sp-e.sp1" merge="sp-e.sp1" size="131072" crc="2723a5b5"/>
+		<rom name="sp1-u4.bin" merge="sp1-u4.bin" size="131072" crc="1179a30f"/>
+		<rom name="sp1-u3.bin" merge="sp1-u3.bin" size="131072" crc="2025b7a2"/>
+		<rom name="vs-bios.rom" merge="vs-bios.rom" size="131072" crc="f0e8f27d"/>
+		<rom name="sp-j2.sp1" merge="sp-j2.sp1" size="131072" crc="acede59c"/>
+		<rom name="sp1.jipan.1024" merge="sp1.jipan.1024" size="131072" crc="9fb0abe4"/>
+		<video type="raster" orientation="horizontal" width="304" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="2020bb" romof="neogeo" sourcefile="neogeo/d_neogeo.cpp">
+		<description>2020 Super Baseball (set 1)</description>
+		<year>1991</year>
+		<manufacturer>SNK / Pallas</manufacturer>
+		<rom name="030-p1.p1" size="524288" crc="d396c9cb"/>
+		<rom name="030-s1.s1" size="131072" crc="7015b8fc"/>
+		<rom name="030-c1.c1" size="1048576" crc="4f5e19bd"/>
+		<rom name="030-c2.c2" size="1048576" crc="d6314bf0"/>
+		<rom name="030-c3.c3" size="1048576" crc="47fddfee"/>
+		<rom name="030-c4.c4" size="1048576" crc="780d1c4e"/>
+		<rom name="030-m1.m1" size="131072" crc="4cf466ec"/>
+		<rom name="030-v1.v1" size="1048576" crc="d4ca364e"/>
+		<rom name="030-v2.v2" size="1048576" crc="54994455"/>
+		<rom name="sp-s3.sp1" merge="sp-s3.sp1" size="131072" crc="91b64be3"/>
+		<rom name="sp-s2.sp1" merge="sp-s2.sp1" size="131072" crc="9036d879"/>
+		<rom name="sp-s.sp1" merge="sp-s.sp1" size="131072" crc="c7f2fa45"/>
+		<rom name="sp-u2.sp1" merge="sp-u2.sp1" size="131072" crc="e72943de"/>
+		<rom name="sp1-u2" merge="sp1-u2" size="131072" crc="62f021f4"/>
+		<rom name="sp-e.sp1" merge="sp-e.sp1" size="131072" crc="2723a5b5"/>
+		<rom name="sp1-u4.bin" merge="sp1-u4.bin" size="131072" crc="1179a30f"/>
+		<rom name="sp1-u3.bin" merge="sp1-u3.bin" size="131072" crc="2025b7a2"/>
+		<rom name="vs-bios.rom" merge="vs-bios.rom" size="131072" crc="f0e8f27d"/>
+		<rom name="sp-j2.sp1" merge="sp-j2.sp1" size="131072" crc="acede59c"/>
+		<rom name="sp1.jipan.1024" merge="sp1.jipan.1024" size="131072" crc="9fb0abe4"/>
+		<video type="raster" orientation="horizontal" width="304" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="2020bba" cloneof="2020bb" romof="2020bb" sourcefile="neogeo/d_neogeo.cpp">
+		<description>2020 Super Baseball (set 2)</description>
+		<year>1991</year>
+		<manufacturer>SNK / Pallas</manufacturer>
+		<rom name="030-epr.p1" size="524288" crc="c59be3dd"/>
+		<rom name="030-s1.s1" merge="030-s1.s1" size="131072" crc="7015b8fc"/>
+		<rom name="030-c1.c1" merge="030-c1.c1" size="1048576" crc="4f5e19bd"/>
+		<rom name="030-c2.c2" merge="030-c2.c2" size="1048576" crc="d6314bf0"/>
+		<rom name="030-c3.c3" merge="030-c3.c3" size="1048576" crc="47fddfee"/>
+		<rom name="030-c4.c4" merge="030-c4.c4" size="1048576" crc="780d1c4e"/>
+		<rom name="030-m1.m1" merge="030-m1.m1" size="131072" crc="4cf466ec"/>
+		<rom name="030-v1.v1" merge="030-v1.v1" size="1048576" crc="d4ca364e"/>
+		<rom name="030-v2.v2" merge="030-v2.v2" size="1048576" crc="54994455"/>
+		<rom name="sp-s3.sp1" merge="sp-s3.sp1" size="131072" crc="91b64be3"/>
+		<rom name="sp-s2.sp1" merge="sp-s2.sp1" size="131072" crc="9036d879"/>
+		<rom name="sp-s.sp1" merge="sp-s.sp1" size="131072" crc="c7f2fa45"/>
+		<rom name="sp-u2.sp1" merge="sp-u2.sp1" size="131072" crc="e72943de"/>
+		<rom name="sp1-u2" merge="sp1-u2" size="131072" crc="62f021f4"/>
+		<rom name="sp-e.sp1" merge="sp-e.sp1" size="131072" crc="2723a5b5"/>
+		<rom name="sp1-u4.bin" merge="sp1-u4.bin" size="131072" crc="1179a30f"/>
+		<rom name="sp1-u3.bin" merge="sp1-u3.bin" size="131072" crc="2025b7a2"/>
+		<rom name="vs-bios.rom" merge="vs-bios.rom" size="131072" crc="f0e8f27d"/>
+		<rom name="sp-j2.sp1" merge="sp-j2.sp1" size="131072" crc="acede59c"/>
+		<rom name="sp1.jipan.1024" merge="sp1.jipan.1024" size="131072" crc="9fb0abe4"/>
+		<video type="raster" orientation="horizontal" width="304" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+</datafile>

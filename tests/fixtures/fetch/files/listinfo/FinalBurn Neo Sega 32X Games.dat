@@ -1,0 +1,55 @@
+<?xml version="1.0"?>
+<!DOCTYPE datafile PUBLIC "-//FinalBurn Neo//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+
+<datafile>
+	<header>
+		<name>FinalBurn Neo - Sega 32X Games</name>
+		<description>FinalBurn Neo v1.0.0.03 Sega 32X Games</description>
+		<category>Standard DatFile</category>
+		<version>1.0.0.03</version>
+		<author>FinalBurn Neo</author>
+		<homepage>https://neo-source.com/</homepage>
+		<url>https://neo-source.com/</url>
+		<clrmamepro forcenodump="ignore"/>
+	</header>
+	<game name="aburnere" cloneof="aburner" romof="aburner" sourcefile="megadrive/d_sega32x.cpp">
+		<description>After Burner Complete (Europe)</description>
+		<year>1994</year>
+		<manufacturer>Sega</manufacturer>
+		<rom name="After Burner Complete (Europe).32x" size="2097152" crc="029106f5"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="aburner" sourcefile="megadrive/d_sega32x.cpp">
+		<description>After Burner Complete ~ After Burner (Japan, USA)</description>
+		<year>1994</year>
+		<manufacturer>Sega</manufacturer>
+		<rom name="After Burner Complete ~ After Burner (Japan, USA).32x" size="2097152" crc="204044c4"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="bcracers" sourcefile="megadrive/d_sega32x.cpp">
+		<description>BC Racers (USA)</description>
+		<year>1995</year>
+		<manufacturer>Core Design</manufacturer>
+		<rom name="BC Racers (USA).32x" size="3145728" crc="936c3d27"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="blackthn" sourcefile="megadrive/d_sega32x.cpp">
+		<description>Blackthorne (USA)</description>
+		<year>1995</year>
+		<manufacturer>Interplay</manufacturer>
+		<rom name="Blackthorne (USA).32x" size="3145728" crc="d1a60a47"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="brutal" sourcefile="megadrive/d_sega32x.cpp">
+		<description>Brutal - Above the Claw (USA)</description>
+		<year>1995</year>
+		<manufacturer>GameTek</manufacturer>
+		<rom name="Brutal - Above the Claw (USA).32x" size="3145728" crc="7a72c939"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+</datafile>
