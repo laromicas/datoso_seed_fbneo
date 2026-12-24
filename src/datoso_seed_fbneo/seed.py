@@ -1,4 +1,4 @@
-"""The 2.0 definition of the seed (datoso 2 uses it from phase 8 of the overhaul; until then the 1.x modules)."""
+"""The definition of the seed."""
 import platform
 import shutil
 import subprocess
