@@ -103,3 +103,18 @@ def test_the_windows_process_is_stopped_by_its_path(monkeypatch, tmp_path):
     assert calls == []
     seed.kill_windows_process(tmp_path / 'fbneo64.exe')
     assert "$_.Path -eq 'C:\\it''s\\fbneo64.exe'" in calls[1][3]
+
+
+def test_the_emulator_keeps_its_configuration(tmp_path):
+    """It asks to accept its terms if it does not find it: every fetch must run it in the same folder."""
+    script = 'test -e config/agreed || echo asked >> ../asked; mkdir -p config; touch config/agreed; echo "$1"'
+    for name in ('first', 'second'):
+        (tmp_path / name).mkdir()
+    assert run_emulator(tmp_path / 'first', script).fetched.result == 'ok'
+    exe = next(tmp_path.rglob('exe'))
+    assert (exe / 'config/agreed').is_file()
+    assert (exe.parent / 'asked').read_text() == 'asked\n'
+    target = tmp_path / 'second' / exe.relative_to(tmp_path / 'first')
+    shutil.copytree(exe, target)
+    assert run_emulator(tmp_path / 'second', script).fetched.result == 'ok'
+    assert not (target.parent / 'asked').exists()

@@ -91,7 +91,7 @@ def fetch(ctx: FetchContext) -> None:
         msg = f'System = {system}: it must be one of {", ".join(BUILDS)}'
         raise SeedFetchError(msg)
     archive, executable = BUILDS[system]
-    folder = ctx.work / 'emulator'
+    folder = ctx.permanent('exe')  # the emulator asks to accept its terms if it does not find its configuration
     shutil.unpack_archive(ctx.download(f'{RELEASES}/{archive}'), folder)
     program = folder / executable
     if program.exists():
