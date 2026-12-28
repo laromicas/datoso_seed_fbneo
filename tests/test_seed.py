@@ -108,8 +108,8 @@ def test_a_stop_is_seen_while_the_emulator_runs(tmp_path):
     assert time.monotonic() - start < 10  # noqa: PLR2004
 
 
-@pytest.mark.parametrize('closes', [True, False])
-def test_an_emulator_left_open_is_closed(tmp_path, monkeypatch, closes):
+@pytest.mark.parametrize(('answer', 'closes'), [(True, True), (True, False), (False, False)])
+def test_an_open_emulator_is_closed_if_the_user_agrees(tmp_path, monkeypatch, answer, closes):
     program, stopped = tmp_path / 'fbneo64.exe', []
     program.write_text('old')
     real = Path.unlink
@@ -122,11 +122,11 @@ def test_an_emulator_left_open_is_closed(tmp_path, monkeypatch, closes):
     monkeypatch.setattr(seed, 'kill_windows_process', stopped.append)
     monkeypatch.setattr(seed.time, 'sleep', lambda _: None)
     if closes:
-        seed.remove_program(program)
+        seed.remove_program(program, lambda _: answer)
     else:
         with pytest.raises(seed.SeedFetchError, match='close fbneo64.exe'):
-            seed.remove_program(program)
-    assert (stopped, program.exists()) == ([program], not closes)
+            seed.remove_program(program, lambda _: answer)
+    assert (stopped, program.exists()) == ([program] if answer else [], not closes)
 
 
 def test_the_windows_process_is_stopped_by_its_path(monkeypatch, tmp_path):

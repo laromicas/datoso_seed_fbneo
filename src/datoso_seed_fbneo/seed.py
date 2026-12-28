@@ -1,4 +1,5 @@
 """The definition of the seed."""
+import logging
 import platform
 import shutil
 import subprocess
@@ -20,6 +21,7 @@ from datoso.seed import (
 
 from datoso_seed_fbneo import __description__, __version__
 
+logger = logging.getLogger('datoso_seed_fbneo')
 LOOK = 0.5  # seconds between two looks at a stop, or at a program that is ending
 TRIES = 20
 LIBRETRO = 'https://github.com/libretro/FBNeo/archive/refs/heads/master.zip'
@@ -97,7 +99,7 @@ def fetch(ctx: FetchContext) -> None:
     archive, executable = BUILDS[system]
     folder = ctx.permanent('exe')  # the emulator asks to accept its terms if it does not find its configuration
     program, file = folder / executable, ctx.download(f'{RELEASES}/{archive}')
-    remove_program(program)
+    remove_program(program, ctx.confirm)
     shutil.unpack_archive(file, folder)
     if program.exists():
         program.chmod(0o755)
@@ -107,13 +109,16 @@ def fetch(ctx: FetchContext) -> None:
     ctx.progress('DATs from the emulator', len(LISTINFOS), len(LISTINFOS))
 
 
-def remove_program(program: Path) -> None:
-    """Remove the old emulator; if a run that was cut left it open, stop it first (Windows locks its file)."""
+def remove_program(program: Path, confirm: Callable[[str], bool]) -> None:
+    """Remove the old emulator; if it is open (Windows locks its file), close it, unless the user says no."""
     for number in range(TRIES):
         try:
             program.unlink(missing_ok=True)
         except OSError:  # WSL says "Input/output error" for a locked file
             if number == 0:
+                if not confirm(f'{program.name} is open (a run that was cut can leave it so). Close it?'):
+                    break
+                logger.warning('Closing %s, which was open', program)
                 kill_windows_process(program)
             time.sleep(LOOK)
         else:
