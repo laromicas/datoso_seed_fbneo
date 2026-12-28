@@ -1,6 +1,7 @@
 """The 2.0 definition: golden files, and whole runs with no network and no real emulator."""
 import json
 import shutil
+import time
 import zipfile
 from pathlib import Path
 
@@ -89,6 +90,43 @@ def test_an_interrupted_run_stops_the_emulator(tmp_path, monkeypatch):
         run_emulator(tmp_path, 'sleep 30')
     assert started[0].poll() is not None
     assert [path.name for path in windows] == ['fbneo']
+
+
+def test_a_stop_is_seen_while_the_emulator_runs(tmp_path):
+    program = tmp_path / 'fbneo'
+    program.write_text('#!/bin/sh\nexec sleep 30\n')
+    program.chmod(0o755)
+    looks = []
+
+    def look():
+        looks.append(1)
+        if len(looks) > 1:
+            raise KeyboardInterrupt
+    start = time.monotonic()
+    with pytest.raises(KeyboardInterrupt):
+        seed.write_dat(program, '-listinfo', tmp_path / 'x.dat', look)
+    assert time.monotonic() - start < 10  # noqa: PLR2004
+
+
+@pytest.mark.parametrize(('answer', 'closes'), [(True, True), (True, False), (False, False)])
+def test_an_open_emulator_is_closed_if_the_user_agrees(tmp_path, monkeypatch, answer, closes):
+    program, stopped = tmp_path / 'fbneo64.exe', []
+    program.write_text('old')
+    real = Path.unlink
+
+    def unlink(path, missing_ok=False):  # noqa: FBT002
+        if path == program and not (closes and stopped):
+            raise OSError(5, 'Input/output error')
+        real(path, missing_ok)
+    monkeypatch.setattr(Path, 'unlink', unlink)
+    monkeypatch.setattr(seed, 'kill_windows_process', stopped.append)
+    monkeypatch.setattr(seed.time, 'sleep', lambda _: None)
+    if closes:
+        seed.remove_program(program, lambda _: answer)
+    else:
+        with pytest.raises(seed.SeedFetchError, match='close fbneo64.exe'):
+            seed.remove_program(program, lambda _: answer)
+    assert (stopped, program.exists()) == ([program] if answer else [], not closes)
 
 
 def test_the_windows_process_is_stopped_by_its_path(monkeypatch, tmp_path):
