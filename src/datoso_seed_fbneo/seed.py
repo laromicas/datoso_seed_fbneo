@@ -2,6 +2,8 @@
 import platform
 import shutil
 import subprocess
+import time
+from collections.abc import Callable
 from contextlib import suppress
 from pathlib import Path
 
@@ -18,6 +20,8 @@ from datoso.seed import (
 
 from datoso_seed_fbneo import __description__, __version__
 
+LOOK = 0.5  # seconds between two looks at a stop, or at a program that is ending
+TRIES = 20
 LIBRETRO = 'https://github.com/libretro/FBNeo/archive/refs/heads/master.zip'
 RELEASES = 'https://github.com/finalburnneo/FBNeo/releases/download/latest'
 BUILDS = {  # System: (zip, executable)
@@ -92,17 +96,37 @@ def fetch(ctx: FetchContext) -> None:
         raise SeedFetchError(msg)
     archive, executable = BUILDS[system]
     folder = ctx.permanent('exe')  # the emulator asks to accept its terms if it does not find its configuration
-    shutil.unpack_archive(ctx.download(f'{RELEASES}/{archive}'), folder)
-    program = folder / executable
+    program, file = folder / executable, ctx.download(f'{RELEASES}/{archive}')
+    remove_program(program)
+    shutil.unpack_archive(file, folder)
     if program.exists():
         program.chmod(0o755)
     for number, (switch, file) in enumerate(LISTINFOS.items(), 1):
-        write_dat(program, switch, ctx.folder() / file)
-        ctx.progress('DATs from the emulator', number, len(LISTINFOS))
+        write_dat(program, switch, ctx.folder() / file,
+                  lambda done=number - 1: ctx.progress('DATs from the emulator', done, len(LISTINFOS)))
+    ctx.progress('DATs from the emulator', len(LISTINFOS), len(LISTINFOS))
 
 
-def write_dat(executable: Path, switch: str, output: Path) -> None:
-    """Run the emulator with a -listinfo switch and write its DAT; raise SeedFetchError if it can't."""
+def remove_program(program: Path) -> None:
+    """Remove the old emulator; if a run that was cut left it open, stop it first (Windows locks its file)."""
+    for number in range(TRIES):
+        try:
+            program.unlink(missing_ok=True)
+        except OSError:  # WSL says "Input/output error" for a locked file
+            if number == 0:
+                kill_windows_process(program)
+            time.sleep(LOOK)
+        else:
+            return
+    msg = f'{program} is in use, or cannot be changed: close {program.name} and try again'
+    raise SeedFetchError(msg)
+
+
+def write_dat(executable: Path, switch: str, output: Path, look: Callable[[], None]) -> None:
+    """Run the emulator with a -listinfo switch and write its DAT; raise SeedFetchError if it can't.
+
+    ``look`` is called while it runs: it raises if the user stops the fetch.
+    """
     with output.open('wb') as dat:
         try:
             process = subprocess.Popen(  # noqa: S603
@@ -112,7 +136,13 @@ def write_dat(executable: Path, switch: str, output: Path) -> None:
             msg = f"can't run {executable.name} (a Windows build needs Windows or WSL interop): {exc}"
             raise SeedFetchError(msg) from exc
         try:
-            _, stderr = process.communicate()
+            while True:
+                look()
+                try:
+                    _, stderr = process.communicate(timeout=LOOK)
+                    break
+                except subprocess.TimeoutExpired:
+                    continue
         except BaseException:
             stop_emulator(process, executable)
             raise
